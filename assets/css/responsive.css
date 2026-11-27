@@ -1,0 +1,145 @@
+/* ==========================================================================
+   Responsive Styles
+   ========================================================================== */
+
+@media (max-width: 991.98px) {
+
+    /* Navbar adjust for mobile */
+
+
+    .navbar-brand {
+        font-size: 1.4rem;
+    }
+
+    .navbar {
+        padding-top: 0.8rem;
+        padding-bottom: 0.8rem;
+    }
+
+    /* Offcanvas Mobile Menu */
+    .offcanvas {
+        background-color: var(--bg-color);
+        border-right: none;
+        max-width: 85vw;
+        /* slightly smaller than 100% on small devices */
+    }
+
+    .offcanvas-header {
+        border-bottom: 1px solid rgba(74, 63, 53, 0.05) !important;
+        padding: 1.5rem;
+    }
+
+    .offcanvas-title {
+        letter-spacing: 0.1em;
+        font-size: 1.25rem;
+        color: var(--text-color);
+    }
+
+    .offcanvas-body {
+        padding: 1.5rem;
+    }
+
+    .offcanvas-body .nav-link {
+        font-size: 1.1rem;
+        padding: 1rem 0 !important;
+        border-bottom: 1px solid rgba(74, 63, 53, 0.05);
+    }
+
+    .offcanvas-body .nav-link::after {
+        display: none;
+        /* Hide desktop underline animation */
+    }
+
+    .offcanvas-body .nav-link i {
+        width: 18px;
+        height: 18px;
+        transition: var(--transition-smooth);
+    }
+
+    .offcanvas-body .nav-link[aria-expanded="true"] i {
+        transform: rotate(180deg);
+        color: var(--primary-color);
+    }
+
+    .mobile-submenu li a {
+        color: var(--text-color);
+        display: block;
+        padding: 0.6rem 0;
+        font-size: 0.95rem;
+        opacity: 0.8;
+        transition: var(--transition-smooth);
+    }
+
+    .mobile-submenu li a:hover {
+        color: var(--primary-color);
+        opacity: 1;
+        padding-left: 0.25rem;
+    }
+
+    .mobile-menu-footer a {
+        color: var(--text-color);
+        font-weight: 500;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        font-size: 0.85rem;
+        transition: var(--transition-smooth);
+    }
+
+    .mobile-menu-footer a:hover {
+        color: var(--primary-color);
+    }
+
+    .mobile-menu-footer i {
+        width: 18px;
+        height: 18px;
+        color: var(--text-color);
+        transition: var(--transition-smooth);
+    }
+
+    .mobile-menu-footer a:hover i {
+        color: var(--primary-color);
+    }
+
+    /* Announcement bar mobile adjust */
+    .announcement-bar {
+        font-size: 0.7rem;
+        padding: 0.5rem 1rem !important;
+    }
+
+    /* Hero Mobile Adjustments */
+    .hero-section {
+        height: auto;
+        min-height: 100vh;
+        padding: 5rem 0 3rem 0;
+        text-align: center;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 1rem;
+    }
+
+    .hero-actions {
+        justify-content: center;
+    }
+
+    .btn-luxury,
+    .btn-luxury-outline {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+/* For larger tablets and desktop, ensure dropdown behaves seamlessly */
+@media (min-width: 992px) {
+    .navbar-expand-lg .navbar-nav .dropdown-menu {
+        left: 0;
+
+    }
+
+    .nav-item.dropdown .dropdown-toggle {
+        cursor: default;
+        /* Use hover instead of click for desktop */
+    }
+}
